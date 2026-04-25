@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>과외 안내</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(180deg, #f7f7f8, #ececf1);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      text-align: center;
+      width: 90%;
+      max-width: 420px;
+      animation: fadeIn 1s ease;
+    }
+
+    h1 {
+      margin-bottom: 40px;
+      font-size: 26px;
+      letter-spacing: -0.5px;
+    }
+
+    .btn {
+      display: block;
+      margin: 18px 0;
+      padding: 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.25s ease;
+      color: white;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+      filter: brightness(0.95);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .title {
+      font-size: 13px;
+      opacity: 0.85;
+      margin-bottom: 4px;
+    }
+
+    /* 주황 계열 톤 3단계 */
+    .btn1 { background: #f97316; }  /* 기본 주황 */
+    .btn2 { background: #fb923c; }  /* 연한 주황 */
+    .btn3 { background: #ea580c; }  /* 진한 주황 */
+
+    /* 반짝이는 효과 */
+    .btn::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -75%;
+      width: 50%;
+      height: 100%;
+      background: rgba(255,255,255,0.25);
+      transform: skewX(-20deg);
+      transition: 0.5s;
+    }
+
+    .btn:hover::after {
+      left: 125%;
+    }
+
+    /* 등장 애니메이션 */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>과외 안내</h1>
+
+    <a href="file1.pdf" download class="btn btn1">
+      <div class="title">과외 소개서</div>
+      다운로드
+    </a>
+
+    <a href="file2.pdf" download class="btn btn2">
+      <div class="title">수업 커리큘럼</div>
+      다운로드
+    </a>
+
+    <a href="file3.pdf" download class="btn btn3">
+      <div class="title">과외 문의</div>
+      다운로드
+    </a>
+
+  </div>
+</body>
+</html>
